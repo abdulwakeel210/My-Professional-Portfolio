@@ -1,0 +1,17 @@
+{
+  "private": true,
+  "version": "1.0.0",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "express-session": "^1.18.2"
+  },
+  "name": "wakeel-ecommerce-management-system",
+  "description": "Full-stack portfolio e-commerce demo using Express and built-in SQLite"
+}
